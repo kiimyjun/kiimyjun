@@ -16,7 +16,8 @@ I'm cooking up something fun.
 ⣿⣿⣿⣷⣄⠀⠙⠷⠘⢿⣿⣿⡇⠀⠀⣿⣿⡿⠃⢿⠗⠀⢀⣾⣿⣿⣿⣿⣿⣿
 ⣿⣿⣿⣿⣿⣷⣄⣀⣀⣬⣻⣛⣧⣶⣦⣛⡿⣁⣀⠀⣠⣴⣿⣿⣿⣿⣿⣿⣿⣿
 ```
-## Open Source Contributions
+
+> ## Open Source Contributions
 <p>
   <a href="https://github.com/jamesondh/chimera-vocal-synth"><img src="./profile-contribfolio/jamesondh/chimera-vocal-synth/repository.svg" alt="chimera-vocal-synth" width="880" /></a><br />
   <a href="https://github.com/jamesondh/chimera-vocal-synth/pull/237"><img src="./profile-contribfolio/jamesondh/chimera-vocal-synth/pr-237.svg" alt="PR #237: Speak: text stopped while the audio started or the dictionary loaded stays unsaid · Merged" width="880" /></a><br />
