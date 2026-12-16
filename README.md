@@ -1,3 +1,4 @@
+![kiimyjun ASCII 헤더](./kiimyjun.gif)
 ⚠️ README 공사중
 <details>
 <summary><b>Open Source Contributions</b></summary>
