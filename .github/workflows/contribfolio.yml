@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
-      - uses: kiimyjun/contribfolio@a367b3e1dfce2209fc7b675a5b6f9da58ac471db
+      - uses: kiimyjun/contribfolio@9a43e1745802365158bed6f12044a1ef775eb64e
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: "kiimyjun"
