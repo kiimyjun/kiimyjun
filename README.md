@@ -1,5 +1,10 @@
 <!-- ![kiimyjun ASCII 헤더](./kiimyjun.gif) -->
 ⚠️ README 공사중
+### Tech Stacks
+
+![Codex](https://img.shields.io/badge/Codex-000000?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claudecode&logoColor=white)
+
 <details>
 <summary><b>Open Source Contributions</b></summary>
 <sub>-<sub>
