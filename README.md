@@ -4,6 +4,7 @@
 
 ![Codex](https://img.shields.io/badge/Codex-000000?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claudecode&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 <details>
 <summary><b>Open Source Contributions</b></summary>
