@@ -18,11 +18,11 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
-      - uses: kiimyjun/contribfolio@9a43e1745802365158bed6f12044a1ef775eb64e
+      - uses: kiimyjun/contribfolio@a9f1f3a3cc0650f330e223fd9340cfafa5dbcf1c
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: "kiimyjun"
-          config: WzEsIk9wZW4gU291cmNlIENvbnRyaWJ1dGlvbnMiLFtbInByOmphbWVzb25kaC9jaGltZXJhLXZvY2FsLXN5bnRoIzIzNyIsIlNwZWFrOiB0ZXh0IHN0b3BwZWQgd2hpbGUgdGhlIGF1ZGlvIHN0YXJ0ZWQgb3IgdGhlIGRpY3Rpb25hcnkgbG9hZGVkIHN0YXlzIHVuc2FpZCIsIiJdLFsicHI6aHVnZ2luZy1mYWNlLWtyZXcvbGlnaHRldmFsIzciLCJ0ZXN0KGlmZXZhbC1rbyk6IGdlbmVyYXRlIHJlcHJvZHVjaWJsZSBRd2VuIHJlc3BvbnNlcyBmb3IgdGhlIGZ1bGwgc3BsaXQiLCIiXSxbInByOmh1Z2dpbmctZmFjZS1rcmV3L2xpZ2h0ZXZhbCM1IiwidGVzdChpZmV2YWwta28pOiBhZGQgcmVwcm9kdWNpYmxlIFF3ZW4gcmVzcG9uc2UgZ2VuZXJhdGlvbiBmb3IgMjMgcHJvbXB0cyIsIiJdXV0
+          config: WzEsIk9wZW4gU291cmNlIENvbnRyaWJ1dGlvbnMiLFtbInByOmh1Z2dpbmctZmFjZS1rcmV3L2xpZ2h0ZXZhbCM3IiwidGVzdChpZmV2YWwta28pOiBnZW5lcmF0ZSByZXByb2R1Y2libGUgUXdlbiByZXNwb25zZXMgZm9yIHRoZSBmdWxsIHNwbGl0IiwiIl0sWyJwcjpodWdnaW5nLWZhY2Uta3Jldy9saWdodGV2YWwjNSIsInRlc3QoaWZldmFsLWtvKTogYWRkIHJlcHJvZHVjaWJsZSBRd2VuIHJlc3BvbnNlIGdlbmVyYXRpb24gZm9yIDIzIHByb21wdHMiLCIiXSxbInByOmphbWVzb25kaC9jaGltZXJhLXZvY2FsLXN5bnRoIzIzNyIsIlNwZWFrOiB0ZXh0IHN0b3BwZWQgd2hpbGUgdGhlIGF1ZGlvIHN0YXJ0ZWQgb3IgdGhlIGRpY3Rpb25hcnkgbG9hZGVkIHN0YXlzIHVuc2FpZCIsIiJdLFsicHI6amFtZXNvbmRoL2NoaW1lcmEtdm9jYWwtc3ludGgjMjM5IiwiU3BlYWssIFNpbmc6IGEgcGxhbiBvdmVyIDQwMDAgZ2VzdHVyZXMgaXMgc2NoZWR1bGVkIHdob2xlIChpdHMgdGFpbCB3YXMgZHJvcHBlZCwgYW5kIGxvbmcgdGV4dCB3ZW50IHNpbGVudCBwYXJ0d2F5KSIsIiJdXV0
       - name: Commit card images
         run: |
           git add -- profile-contribfolio
