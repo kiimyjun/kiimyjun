@@ -9,11 +9,8 @@
 <details>
 <summary><b>Open Source Contributions</b></summary>
 <br>
-<p>
-  <a href="https://github.com/Hugging-Face-KREW/lighteval/pulls?q=is%3Apr%20author%3Akiimyjun"><img src="./profile-contribfolio/hugging-face-krew/lighteval/card.svg" alt="lighteval · 2 PRs · 2 merged" width="880" /></a><br />
-</p>
+[![lighteval](https://contribfolio.vercel.app/api/github/users/kiimyjun/card?part=grouped&repository=Hugging-Face-KREW/lighteval&config=WzIsW1siaHVnZ2luZy1mYWNlLWtyZXcvbGlnaHRldmFsIixbNyw1XV1dXQ)](https://github.com/Hugging-Face-KREW/lighteval/pulls?q=is%3Apr%20author%3Akiimyjun)
 
-<p>
-  <a href="https://github.com/jamesondh/chimera-vocal-synth/pulls?q=is%3Apr%20author%3Akiimyjun"><img src="./profile-contribfolio/jamesondh/chimera-vocal-synth/card.svg" alt="chimera-vocal-synth · 2 PRs · 2 merged" width="880" /></a><br />
-</p>
+[![chimera-vocal-synth](https://contribfolio.vercel.app/api/github/users/kiimyjun/card?part=grouped&repository=jamesondh/chimera-vocal-synth&config=WzIsW1siamFtZXNvbmRoL2NoaW1lcmEtdm9jYWwtc3ludGgiLFsyMzcsMjM5XV1dXQ)](https://github.com/jamesondh/chimera-vocal-synth/pulls?q=is%3Apr%20author%3Akiimyjun)
+
 </details>
